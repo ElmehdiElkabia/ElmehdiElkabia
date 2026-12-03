@@ -72,24 +72,39 @@
   <a href="https://github.com/ElmehdiElkabia?tab=repositories&amp;type=public">All public repositories</a>
 </p>
 
-<h2>Technical Toolkit</h2>
+<h2 align="center">Technical Toolkit</h2>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top">
-<h3>Languages</h3>
-<p>C, C++, JavaScript, TypeScript, PHP</p>
-</td>
-<td width="33%" valign="top">
-<h3>Web</h3>
-<p>React, Next.js, Tailwind CSS, Laravel, Node.js, Express</p>
-</td>
-<td width="34%" valign="top">
-<h3>Data &amp; Infrastructure</h3>
-<p>MySQL, MongoDB, Redis, Docker, Nginx, Linux, Git</p>
-</td>
-</tr>
-</table>
+<p align="center">
+  <strong>Languages</strong><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,js,ts,php&amp;theme=dark">
+    <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,php&amp;theme=light" alt="C, C++, JavaScript, TypeScript, and PHP">
+  </picture>
+</p>
+
+<p align="center">
+  <strong>Web Development</strong><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,laravel,nodejs,express&amp;theme=dark">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,laravel,nodejs,express&amp;theme=light" alt="React, Next.js, Tailwind CSS, Laravel, Node.js, and Express">
+  </picture>
+</p>
+
+<p align="center">
+  <strong>Databases &amp; Caching</strong><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,mongodb,redis&amp;theme=dark">
+    <img src="https://skillicons.dev/icons?i=mysql,mongodb,redis&amp;theme=light" alt="MySQL, MongoDB, and Redis">
+  </picture>
+</p>
+
+<p align="center">
+  <strong>Infrastructure &amp; Tools</strong><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,nginx,linux,git&amp;theme=dark">
+    <img src="https://skillicons.dev/icons?i=docker,nginx,linux,git&amp;theme=light" alt="Docker, Nginx, Linux, and Git">
+  </picture>
+</p>
 
 <h2>Contribution Activity</h2>
 
