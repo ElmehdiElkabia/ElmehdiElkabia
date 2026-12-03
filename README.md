@@ -1,73 +1,91 @@
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:1e1e2e,100:45475a&amp;height=130&amp;section=header&amp;text=El%20Mehdi%20Elkabia&amp;fontSize=38&amp;fontColor=cba6f7&amp;fontAlignY=42&amp;desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&amp;descSize=16&amp;descAlignY=73" alt="El Mehdi Elkabia — Software Engineer and Full-Stack Developer" />
-  <p><strong>1337 Coding School · 42 Network · Morocco</strong></p>
-  <a href="https://www.elmehdielkabia.dev/"><img src="https://img.shields.io/badge/Portfolio-1e1e2e?style=for-the-badge&amp;logo=vercel&amp;logoColor=cba6f7" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/el-mehdi-elkabia"><img src="https://img.shields.io/badge/LinkedIn-1e1e2e?style=for-the-badge&amp;logo=linkedin&amp;logoColor=89b4fa" alt="LinkedIn" /></a>
-  <a href="mailto:elmehdielkabia@gmail.com"><img src="https://img.shields.io/badge/Email-1e1e2e?style=for-the-badge&amp;logo=gmail&amp;logoColor=f38ba8" alt="Email" /></a>
-  <p><img src="https://img.shields.io/badge/Open_to-6--month_PFE_internships-a6e3a1?style=flat-square&amp;labelColor=313244" alt="Open to six-month PFE internships" /></p>
-</div>
+<picture>
+  <source media="(max-width: 540px)" srcset="./assets/profile-banner-mobile.svg">
+  <img src="./assets/profile-banner.svg" width="760" alt="El Mehdi Elkabia, Software Engineer | Full-Stack Developer. I build web applications and the systems that support them. Open to 6-month PFE internships.">
+</picture>
+
+[Portfolio][portfolio] · [LinkedIn][linkedin] · [Email][email]
 
 ## About me
 
-I'm a software engineering student at **1337 Coding School (42 Network)** with a background in full-stack development and systems programming. I enjoy building reliable software, from low-level networking and concurrent systems to modern web applications.
+I’m a software engineering student at **1337 Coding School (42 Network)** in Morocco. I studied full-stack web development at OFPPT and built an operations dashboard during my web development internship at **OCP Benguerir**. My work spans web applications, network servers, and concurrent programs in C. I’m open to a **6-month PFE (final-year) internship** in software engineering, backend development, or full-stack development.
 
-- **Education:** 1337 Coding School · Full-Stack Web Development at OFPPT
-- **Experience:** Web development internship at OCP Benguerir
-- **Engineering foundations:** TCP/IP, sockets, concurrency, processes, threads and algorithms
-- **Currently exploring:** Python, backend engineering and automated testing
+## Featured projects
 
-## Technical toolkit
+### [EventFlow Pro][eventflow]
 
-<div align="center">
-  <p><strong>Languages</strong></p>
-  <p><img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,php&amp;theme=dark" alt="C, C++, Python, JavaScript, TypeScript, PHP" /></p>
-  <p><strong>Frontend &amp; Backend</strong></p>
-  <p><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,vite,nodejs,express,laravel&amp;theme=dark&amp;perline=9" alt="React, Next.js, Tailwind, HTML, CSS, Vite, Node.js, Express, Laravel" /></p>
-  <p><strong>Databases &amp; Infrastructure</strong></p>
-  <p><img src="https://skillicons.dev/icons?i=mysql,mongodb,redis,docker,nginx,linux&amp;theme=dark" alt="MySQL, MongoDB, Redis, Docker, Nginx, Linux" /></p>
-  <p><strong>Developer tools</strong></p>
-  <p><img src="https://skillicons.dev/icons?i=git,github,bash,vscode&amp;theme=dark" alt="Git, GitHub, Bash, VS Code" /></p>
-</div>
+An event management platform with separate workflows for attendees, organizers, and administrators. The React client and Laravel API coordinate who can publish, moderate, and discover events, and who can purchase and validate QR tickets.
 
-## Selected projects
+**Stack** · React, Vite, Laravel, MySQL, Redis
 
-### Full-stack development
+### [Trivia Trap][trivia]
 
-- **Trivia Trap** — Multiplayer trivia and bluffing game with real-time interactions.
-- **[EventFlow Pro](https://github.com/ElmehdiElkabia/EventFlow)** — Full-stack event management platform.
-- **[Portfolio](https://www.elmehdielkabia.dev/)** — Personal developer website and project showcase.
+A real-time multiplayer trivia and bluffing game built by a five-person 42 team. I built server-rendered profiles, match history, achievement displays, and reusable game components. I connected authenticated server-rendered pages with interactive room views and live player presence.
 
-### Systems & infrastructure
+**Stack** · Next.js, TypeScript, FastAPI, PostgreSQL, WebSockets
 
-- **Webserv** — HTTP server implemented in C++98, focused on networking and HTTP request handling.
-- **ft_irc** — IRC server built with C++ and TCP/IP sockets.
-- **[Philosophers](https://github.com/ElmehdiElkabia/philosophers)** — Multithreading and synchronization in C.
-- **Inception** — Docker-based infrastructure with Nginx, WordPress, PHP-FPM and MariaDB.
-- **Minishell** — Unix shell implementation in C.
-- **Cub3D** — Raycasting and 3D rendering in C.
+### [ft_irc][irc]
 
-[Explore all repositories →](https://github.com/ElmehdiElkabia?tab=repositories)
+A C++98 IRC server built as a team project at 42. A single event loop multiplexes non-blocking TCP sockets with `poll()`, handling client connections, channel state, and message broadcasts.
+
+**Stack** · C++98, TCP/IP, POSIX sockets
+
+### [Philosophers][philosophers]
+
+A C implementation of the Dining Philosophers problem. Threads contend for shared forks while tracking deadlines, with mutexes protecting shared state.
+
+**Stack** · C, POSIX threads, mutexes
+
+**More systems work** · [Webserv][webserv] (HTTP/1.1 and CGI) · [Minishell][minishell] (processes, pipelines, and signals) · [Inception][inception] (Docker Compose, Nginx, and MariaDB)
+
+## Technical expertise
+
+<p><img src="./assets/languages.svg" width="24" height="24" align="middle" alt=""> <strong>Programming languages</strong><br>
+C, C++, JavaScript, TypeScript, PHP · Currently exploring Python</p>
+
+<p><img src="./assets/frontend.svg" width="24" height="24" align="middle" alt=""> <strong>Frontend development</strong><br>
+React, Next.js, Tailwind CSS, HTML, CSS</p>
+
+<p><img src="./assets/backend.svg" width="24" height="24" align="middle" alt=""> <strong>Backend development</strong><br>
+Laravel, Node.js, Express, REST APIs</p>
+
+<p><img src="./assets/databases.svg" width="24" height="24" align="middle" alt=""> <strong>Databases</strong><br>
+MySQL, MariaDB, Redis, MongoDB</p>
+
+<p><img src="./assets/systems.svg" width="24" height="24" align="middle" alt=""> <strong>Systems and infrastructure</strong><br>
+Linux, TCP/IP, POSIX sockets and threads, Docker, Nginx</p>
+
+<p><img src="./assets/tools.svg" width="24" height="24" align="middle" alt=""> <strong>Development tools</strong><br>
+Git, GitHub, Bash, Make, Vite, VS Code</p>
 
 ## GitHub activity
 
-<div align="center">
-  <a href="https://github.com/ElmehdiElkabia">
-    <img width="47%" src="https://github-readme-stats.vercel.app/api?username=ElmehdiElkabia&amp;show_icons=true&amp;theme=catppuccin_mocha&amp;hide_border=true&amp;hide_rank=true" alt="GitHub statistics" />
-  </a>
-  <a href="https://github.com/ElmehdiElkabia?tab=repositories">
-    <img width="47%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ElmehdiElkabia&amp;layout=compact&amp;theme=catppuccin_mocha&amp;hide_border=true&amp;langs_count=6" alt="Top repository languages" />
-  </a>
-  <p><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ElmehdiElkabia&amp;bg_color=1e1e2e&amp;color=cdd6f4&amp;line=cba6f7&amp;point=89b4fa&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity" /></p>
-</div>
+[![GitHub statistics for El Mehdi Elkabia](./assets/github-stats.svg)][github]
+[![Most-used languages by code volume in public, non-fork repositories](./assets/github-languages.svg)][repos]
 
-## Let's connect
+<a href="https://github.com/ElmehdiElkabia">
+  <picture>
+    <source media="(max-width: 540px)" srcset="./assets/github-contributions-mobile.svg">
+    <img src="./assets/github-contributions.svg" alt="Contribution activity over the last year">
+  </picture>
+</a>
 
-I'm open to **6-month PFE internships** in software engineering, backend development and full-stack development. I'm interested in contributing to meaningful products and learning from experienced engineering teams.
+[Live contribution calendar][github] · [Browse repositories and languages][repos]
 
-[Portfolio](https://www.elmehdielkabia.dev/) · [LinkedIn](https://www.linkedin.com/in/el-mehdi-elkabia) · [Email](mailto:elmehdielkabia@gmail.com)
+## Contact
 
----
+**Available for a 6-month PFE internship.** I’d be glad to talk about software engineering, backend, or full-stack opportunities.
 
-<div align="center">
-  <sub>Understand the problem. Build the solution. Keep improving.</sub>
-</div>
+[Portfolio][portfolio] · [LinkedIn][linkedin] · [elmehdielkabia@gmail.com][email]
+
+[portfolio]: https://www.elmehdielkabia.dev/
+[linkedin]: https://www.linkedin.com/in/el-mehdi-elkabia
+[email]: mailto:elmehdielkabia@gmail.com
+[github]: https://github.com/ElmehdiElkabia
+[repos]: https://github.com/ElmehdiElkabia?tab=repositories
+[eventflow]: https://github.com/ElmehdiElkabia/EventFlow
+[trivia]: https://github.com/ElmehdiElkabia/Trivia_trap
+[irc]: https://github.com/ElmehdiElkabia/ft_irc
+[philosophers]: https://github.com/ElmehdiElkabia/philosophers
+[webserv]: https://github.com/ElmehdiElkabia/webserv
+[minishell]: https://github.com/ElmehdiElkabia/minishell
+[inception]: https://github.com/ElmehdiElkabia/Inception
