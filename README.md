@@ -121,15 +121,16 @@
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<h2>Let’s Connect</h2>
-<p>I’m looking for a six-month Stage PFE in frontend or full-stack engineering. I also go by <strong>qifrey</strong> online.</p>
-</td>
-<td width="36%" valign="middle" align="right">
-<a href="https://elmehdielkabia.dev/">Portfolio</a><br>
-<a href="https://www.linkedin.com/in/el-mehdi-elkabia/">LinkedIn</a><br>
-<a href="mailto:elmehdielkabia@gmail.com">elmehdielkabia@gmail.com</a>
-</td>
-</tr>
-</table>
+<h2 align="center">Let’s Connect</h2>
 
-<p align="center"><sub>GitHub cards by <a href="https://www.gitskins.com/github-profile-readme-generator">GitSkins</a></sub></p>
+<p align="center">
+  I’m looking for a <strong>six-month Stage PFE</strong> in frontend or full-stack software engineering.<br>
+  If your team is hiring, I’d love to hear what you’re building and discuss how I could contribute.
+</p>
+
+<p align="center">
+  <a href="https://elmehdielkabia.dev/"><img src="https://img.shields.io/badge/Portfolio-EF93C4?style=for-the-badge&amp;logo=vercel&amp;logoColor=382231" alt="Visit my portfolio"></a>
+  <a href="https://www.linkedin.com/in/el-mehdi-elkabia/"><img src="https://img.shields.io/badge/LinkedIn-382231?style=for-the-badge" alt="Connect on LinkedIn"></a>
+  <a href="mailto:elmehdielkabia@gmail.com"><img src="https://img.shields.io/badge/Email-382231?style=for-the-badge&amp;logo=gmail&amp;logoColor=F8BBD0" alt="Email El Mehdi Elkabia"></a>
+</p>
+
