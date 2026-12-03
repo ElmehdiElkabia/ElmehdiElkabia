@@ -5,39 +5,36 @@
 
 [Portfolio][portfolio] · [LinkedIn][linkedin] · [Email][email]
 
-## About me
+## What teams can evaluate quickly
 
-I’m a software engineering student at **1337 Coding School (42 Network)** in Morocco. I studied full-stack web development at OFPPT and built an operations dashboard during my web development internship at **OCP Benguerir**. My work spans web applications, network servers, and concurrent programs in C. I’m open to a **6-month PFE (final-year) internship** in software engineering, backend development, or full-stack development.
+- **Role fit** · Frontend or full-stack engineering, with a foundation in networking and systems programming.
+- **Education and experience** · Software engineering student at **1337 Coding School (42 Network)** in Morocco. Studied full-stack web development at OFPPT and built an operations dashboard during a web development internship at **OCP Benguerir**.
+- **Availability** · Open to a **6-month PFE (final-year) internship**.
 
-## Featured projects
+## Proof at a glance
 
-### [EventFlow Pro][eventflow]
+[![GitHub statistics for El Mehdi Elkabia](./assets/github-stats.svg)][github]
+[![Most-used languages by code volume in public, non-fork repositories](./assets/github-languages.svg)][repos]
 
-An event management platform with separate workflows for attendees, organizers, and administrators. The React client and Laravel API coordinate who can publish, moderate, and discover events, and who can purchase and validate QR tickets.
+[GitHub profile][github] · [Browse public repositories][repos]
 
-**Stack** · React, Vite, Laravel, MySQL, Redis
+## Selected work
 
-### [Trivia Trap][trivia]
+### [Developer portfolio][portfolio-repo]
 
-A real-time multiplayer trivia and bluffing game built by a five-person 42 team. I built server-rendered profiles, match history, achievement displays, and reusable game components. I connected authenticated server-rendered pages with interactive room views and live player presence.
+A responsive React portfolio that brings projects, technical skills, and contact information into one site. Built with reusable UI components and client-side routing. **React · Vite · Tailwind CSS**
 
-**Stack** · Next.js, TypeScript, FastAPI, PostgreSQL, WebSockets
+[Visit the portfolio][portfolio]
 
-### [ft_irc][irc]
+- **[EventFlow Pro][eventflow]** · Event management platform with role-based publishing and moderation, plus QR ticketing. **React · Laravel · MySQL · Redis**
+- **[Trivia Trap][trivia]** · Real-time multiplayer trivia and bluffing game. I built server-rendered profiles, match history, achievement displays, and reusable game components on a five-person 42 team. **Next.js · TypeScript · FastAPI · PostgreSQL · WebSockets**
+- **[Philosophers][philosophers]** · Dining Philosophers simulation that uses mutexes to coordinate access to shared forks and track deadlines. **C · POSIX threads**
+- **[ft_irc][irc]** · IRC server that uses one `poll()` event loop to handle multiple non-blocking TCP connections, channel state, and message broadcasts. **C++98 · TCP/IP · POSIX sockets**
+- **[Alpaca Generator][alpaca]** · Image customizer with randomized styles and downloadable exports. **HTML · CSS · JavaScript · html2canvas**
 
-A C++98 IRC server built as a team project at 42. A single event loop multiplexes non-blocking TCP sockets with `poll()`, handling client connections, channel state, and message broadcasts.
+[More systems work][repos] · [Webserv][webserv] · [Minishell][minishell] · [Inception][inception]
 
-**Stack** · C++98, TCP/IP, POSIX sockets
-
-### [Philosophers][philosophers]
-
-A C implementation of the Dining Philosophers problem. Threads contend for shared forks while tracking deadlines, with mutexes protecting shared state.
-
-**Stack** · C, POSIX threads, mutexes
-
-**More systems work** · [Webserv][webserv] (HTTP/1.1 and CGI) · [Minishell][minishell] (processes, pipelines, and signals) · [Inception][inception] (Docker Compose, Nginx, and MariaDB)
-
-## Technical expertise
+## Technical toolkit
 
 <p><img src="./assets/languages.svg" width="24" height="24" align="middle" alt=""> <strong>Programming languages</strong><br>
 C, C++, JavaScript, TypeScript, PHP · Currently exploring Python</p>
@@ -57,10 +54,7 @@ Linux, TCP/IP, POSIX sockets and threads, Docker, Nginx</p>
 <p><img src="./assets/tools.svg" width="24" height="24" align="middle" alt=""> <strong>Development tools</strong><br>
 Git, GitHub, Bash, Make, Vite, VS Code</p>
 
-## GitHub activity
-
-[![GitHub statistics for El Mehdi Elkabia](./assets/github-stats.svg)][github]
-[![Most-used languages by code volume in public, non-fork repositories](./assets/github-languages.svg)][repos]
+## Contribution activity
 
 <a href="https://github.com/ElmehdiElkabia">
   <picture>
@@ -69,11 +63,11 @@ Git, GitHub, Bash, Make, Vite, VS Code</p>
   </picture>
 </a>
 
-[Live contribution calendar][github] · [Browse repositories and languages][repos]
+[Live contribution calendar][github]
 
-## Contact
+## Let’s talk about the next build
 
-**Available for a 6-month PFE internship.** I’d be glad to talk about software engineering, backend, or full-stack opportunities.
+I’m available for a **6-month PFE internship** in software engineering, frontend, backend, or full-stack development.
 
 [Portfolio][portfolio] · [LinkedIn][linkedin] · [elmehdielkabia@gmail.com][email]
 
@@ -89,3 +83,5 @@ Git, GitHub, Bash, Make, Vite, VS Code</p>
 [webserv]: https://github.com/ElmehdiElkabia/webserv
 [minishell]: https://github.com/ElmehdiElkabia/minishell
 [inception]: https://github.com/ElmehdiElkabia/Inception
+[portfolio-repo]: https://github.com/ElmehdiElkabia/portfolio
+[alpaca]: https://github.com/ElmehdiElkabia/Alpaca_image_generator
