@@ -19,7 +19,7 @@
 </table>
 </div>
 
-<h2>Engineering Focus</h2>
+<!-- <h2>Engineering Focus</h2>
 
 <table width="100%">
 <tr>
@@ -36,7 +36,15 @@
 <p>C and C++ on Linux, with projects covering TCP sockets, HTTP, Unix processes, threads, and synchronization.</p>
 </td>
 </tr>
-</table>
+</table> -->
+
+## Engineering Focus
+
+I build full-stack web applications and work on lower-level systems projects, from real-time browser interactions to TCP servers in C++.
+
+- **Frontend** · I build interfaces with React, Next.js, and TypeScript. In [Trivia Trap](https://github.com/ElmehdiElkabia/Trivia_trap), that means designing the flow from joining a room to submitting bluffs and voting.
+- **Backend** · I build REST APIs and application workflows with Laravel and Node.js. My work includes [EventFlow](https://github.com/ElmehdiElkabia/EventFlow), an event management platform, and an [inventory tool](https://github.com/ElmehdiElkabia/gestion-stock-ocp) from my internship at OCP Benguerir.
+- **Systems** · At 1337 Coding School, I worked on networking and concurrency in C and C++. My projects include [ft_irc](https://github.com/ElmehdiElkabia/ft_irc), a TCP-based IRC server, and [Philosophers](https://github.com/ElmehdiElkabia/philosophers), a concurrency exercise using threads and mutexes.
 
 <h2>GitHub at a Glance</h2>
 
