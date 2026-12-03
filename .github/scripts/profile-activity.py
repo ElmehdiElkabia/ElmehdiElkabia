@@ -5,14 +5,34 @@ from datetime import date
 from html import escape
 from html.parser import HTMLParser
 import json
+import re
 from pathlib import Path
 import subprocess
 from urllib.request import urlopen
 
 LOGIN = "ElmehdiElkabia"
 ASSETS = Path("assets")
-ACCENTS = ("#CBA6F7", "#89B4FA", "#94E2D5", "#A6E3A1", "#FAB387")
-LEVELS = ("#313244", "#454C70", "#626FA5", "#89B4FA", "#94E2D5")
+ACCENTS = ("#58A6FF", "#79C0FF", "#3FB950", "#56D364", "#D29922")
+LEVELS = ("#161B22", "#0E4429", "#006D32", "#26A641", "#39D353")
+
+LIGHT_COLORS = {
+    "#0D1117": "#FFFFFF",
+    "#161B22": "#EFF2F5",
+    "#30363D": "#D0D7DE",
+    "#79C0FF": "#0969DA",
+    "#3FB950": "#1A7F37",
+    "#8B949E": "#57606A",
+    "#56D364": "#1A7F37",
+    "#58A6FF": "#0969DA",
+    "#E6EDF3": "#1F2328",
+    "#D29922": "#9A6700",
+    "#0E4429": "#9BE9A8",
+    "#006D32": "#40C463",
+    "#26A641": "#30A14E",
+    "#39D353": "#216E39",
+    "#26A641": "#30A14E",
+    "#39D353": "#216E39",
+}
 
 
 def api(endpoint, paginate=False):
@@ -34,7 +54,7 @@ class Calendar(HTMLParser):
             self.days[date.fromisoformat(attributes["data-date"])] = int(attributes["data-level"])
 
 
-def text(x, y, value, size=15, color="#CDD6F4", weight=400, anchor="start"):
+def text(x, y, value, size=15, color="#E6EDF3", weight=400, anchor="start"):
     return (
         f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" '
         f'font-weight="{weight}" text-anchor="{anchor}">{escape(str(value))}</text>'
@@ -45,9 +65,9 @@ def card(title, description, width, height, contents):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">
   <title>{escape(title)}</title>
   <desc>{escape(description)}</desc>
-  <rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="14" fill="#1E1E2E" stroke="#45475A"/>
+  <rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="14" fill="#0D1117" stroke="#30363D"/>
   <g font-family="system-ui, sans-serif">
-    {text(18, 30, title, 18, "#CBA6F7", 650)}
+    {text(18, 30, title, 18, "#58A6FF", 650)}
     {chr(10).join(contents)}
   </g>
 </svg>
@@ -63,10 +83,10 @@ def render_stats(repos, profile):
     contents = []
     for index, (label, count) in enumerate(metrics):
         y = 69 + index * 37
-        contents.extend((text(18, y, label, 15, "#A6ADC8"),
+        contents.extend((text(18, y, label, 15, "#8B949E"),
                          text(318, y, count, 23, weight=650, anchor="end")))
         if index < len(metrics) - 1:
-            contents.append(f'<path d="M18 {y + 13}h300" stroke="#45475A"/>')
+            contents.append(f'<path d="M18 {y + 13}h300" stroke="#30363D"/>')
     description = "; ".join(f"{label}: {count}" for label, count in metrics)
     return card("GitHub statistics", description, 336, 176, contents)
 
@@ -89,7 +109,7 @@ def render_languages(repos):
         contents.extend((
             f'<circle cx="22" cy="{y - 5}" r="4" fill="{color}"/>',
             text(34, y, language),
-            text(318, y, percent, 14, "#A6ADC8", anchor="end"),
+            text(318, y, percent, 14, "#8B949E", anchor="end"),
         ))
     description = "By GitHub Linguist bytes in public, non-fork repositories. " + "; ".join(summary)
     return card("Most-used languages", description, 336, 176, contents)
@@ -127,15 +147,15 @@ def draw_calendar(days, origin, column_count, columns, description):
         row, column = divmod(week, columns)
         x, y = 18 + column * 12, 58 + row * 112 + weekday * 12
         if day.day == 1 and week - last_label_column >= 4 and column < columns - 3:
-            contents.append(text(x, y - weekday * 12 - 9, day.strftime("%b"), 11, "#A6ADC8"))
+            contents.append(text(x, y - weekday * 12 - 9, day.strftime("%b"), 11, "#8B949E"))
             last_label_column = week
         contents.append(f'<rect x="{x}" y="{y}" width="10" height="10" rx="2" fill="{LEVELS[level]}"/>')
     for index, color in enumerate(LEVELS):
         x = width - 136 + index * 12
         contents.append(f'<rect x="{x}" y="{height - 25}" width="10" height="10" rx="2" fill="{color}"/>')
     contents.extend((
-        text(width - 146, height - 16, "Less", 12, "#A6ADC8", anchor="end"),
-        text(width - 70, height - 16, "More", 12, "#A6ADC8"),
+        text(width - 146, height - 16, "Less", 12, "#8B949E", anchor="end"),
+        text(width - 70, height - 16, "More", 12, "#8B949E"),
     ))
     return card("Contribution activity", description, width, height, contents)
 
@@ -153,6 +173,8 @@ def main():
     }
     for name, svg in cards.items():
         (ASSETS / f"{name}.svg").write_text(svg, encoding="utf-8")
+        light_svg = re.sub(r"#[0-9A-F]{6}\b", lambda match: LIGHT_COLORS[match[0]], svg)
+        (ASSETS / f"{name}-light.svg").write_text(light_svg, encoding="utf-8")
 
 
 if __name__ == "__main__":

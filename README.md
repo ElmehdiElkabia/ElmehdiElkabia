@@ -1,5 +1,7 @@
 <picture>
+  <source media="(max-width: 540px) and (prefers-color-scheme: light)" srcset="./assets/profile-banner-mobile-light.svg">
   <source media="(max-width: 540px)" srcset="./assets/profile-banner-mobile.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-light.svg">
   <img src="./assets/profile-banner.svg" width="760" alt="El Mehdi Elkabia, Software Engineer | Full-Stack Developer. I build web applications and the systems that support them. Open to 6-month PFE internships.">
 </picture>
 
@@ -13,8 +15,14 @@
 
 ## Proof at a glance
 
-[![GitHub statistics for El Mehdi Elkabia](./assets/github-stats.svg)][github]
-[![Most-used languages by code volume in public, non-fork repositories](./assets/github-languages.svg)][repos]
+<a href="https://github.com/ElmehdiElkabia"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg">
+  <img src="./assets/github-stats.svg" alt="GitHub statistics for El Mehdi Elkabia">
+</picture></a>
+<a href="https://github.com/ElmehdiElkabia?tab=repositories"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/github-languages-light.svg">
+  <img src="./assets/github-languages.svg" alt="Most-used languages by code volume in public, non-fork repositories">
+</picture></a>
 
 [GitHub profile][github] · [Browse public repositories][repos]
 
@@ -58,7 +66,9 @@ Git, GitHub, Bash, Make, Vite, VS Code</p>
 
 <a href="https://github.com/ElmehdiElkabia">
   <picture>
+    <source media="(max-width: 540px) and (prefers-color-scheme: light)" srcset="./assets/github-contributions-mobile-light.svg">
     <source media="(max-width: 540px)" srcset="./assets/github-contributions-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-contributions-light.svg">
     <img src="./assets/github-contributions.svg" alt="Contribution activity over the last year">
   </picture>
 </a>

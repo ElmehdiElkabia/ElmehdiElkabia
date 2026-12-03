@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="198" viewBox="0 0 400 198">
+  <title>El Mehdi Elkabia</title>
+  <desc>Software Engineer | Full-Stack Developer. I build web applications and the systems that support them. Open to 6-month PFE internships.</desc>
+  <defs>
+    <linearGradient id="accent">
+      <stop stop-color="#0969DA"/>
+      <stop offset="1" stop-color="#0969DA"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="398" height="196" rx="15" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="2"/>
+  <rect x="12" y="14" width="3" height="170" rx="1.5" fill="url(#accent)"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="28" y="55" font-size="35" font-weight="720" letter-spacing="-1" fill="#1F2328">El Mehdi Elkabia</text>
+    <text x="29" y="84" font-size="16" font-weight="620" fill="#0969DA">Software Engineer | Full-Stack Developer</text>
+    <text x="29" y="111" font-size="15" fill="#57606A">
+      <tspan x="29">I build web applications and the systems</tspan>
+      <tspan x="29" dy="20">that support them.</tspan>
+    </text>
+    <rect x="28" y="148" width="266" height="32" rx="16" fill="#EFF2F5" stroke="#D0D7DE"/>
+    <circle cx="43" cy="164" r="3.5" fill="#1A7F37"/>
+    <text x="54" y="169" font-size="14" font-weight="550" fill="#1F2328">Open to 6-month PFE internships</text>
+  </g>
+</svg>

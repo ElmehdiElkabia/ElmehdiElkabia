@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="176" viewBox="0 0 336 176">
+  <title>GitHub statistics</title>
+  <desc>Public repos: 29; Repo stars: 2; Followers: 33</desc>
+  <rect x=".5" y=".5" width="335" height="175" rx="14" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="18" y="30" font-size="18" fill="#0969DA" font-weight="650" text-anchor="start">GitHub statistics</text>
+    <text x="18" y="69" font-size="15" fill="#57606A" font-weight="400" text-anchor="start">Public repos</text>
+<text x="318" y="69" font-size="23" fill="#1F2328" font-weight="650" text-anchor="end">29</text>
+<path d="M18 82h300" stroke="#D0D7DE"/>
+<text x="18" y="106" font-size="15" fill="#57606A" font-weight="400" text-anchor="start">Repo stars</text>
+<text x="318" y="106" font-size="23" fill="#1F2328" font-weight="650" text-anchor="end">2</text>
+<path d="M18 119h300" stroke="#D0D7DE"/>
+<text x="18" y="143" font-size="15" fill="#57606A" font-weight="400" text-anchor="start">Followers</text>
+<text x="318" y="143" font-size="23" fill="#1F2328" font-weight="650" text-anchor="end">33</text>
+  </g>
+</svg>

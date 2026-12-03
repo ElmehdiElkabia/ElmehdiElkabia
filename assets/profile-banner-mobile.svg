@@ -3,21 +3,21 @@
   <desc>Software Engineer | Full-Stack Developer. I build web applications and the systems that support them. Open to 6-month PFE internships.</desc>
   <defs>
     <linearGradient id="accent">
-      <stop stop-color="#CBA6F7"/>
-      <stop offset="1" stop-color="#89B4FA"/>
+      <stop stop-color="#58A6FF"/>
+      <stop offset="1" stop-color="#79C0FF"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="398" height="196" rx="15" fill="#1E1E2E" stroke="#45475A" stroke-width="2"/>
+  <rect x="1" y="1" width="398" height="196" rx="15" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
   <rect x="12" y="14" width="3" height="170" rx="1.5" fill="url(#accent)"/>
   <g font-family="system-ui, sans-serif">
-    <text x="28" y="55" font-size="35" font-weight="720" letter-spacing="-1" fill="#CDD6F4">El Mehdi Elkabia</text>
-    <text x="29" y="84" font-size="16" font-weight="620" fill="#CBA6F7">Software Engineer | Full-Stack Developer</text>
-    <text x="29" y="111" font-size="15" fill="#A6ADC8">
+    <text x="28" y="55" font-size="35" font-weight="720" letter-spacing="-1" fill="#E6EDF3">El Mehdi Elkabia</text>
+    <text x="29" y="84" font-size="16" font-weight="620" fill="#58A6FF">Software Engineer | Full-Stack Developer</text>
+    <text x="29" y="111" font-size="15" fill="#8B949E">
       <tspan x="29">I build web applications and the systems</tspan>
       <tspan x="29" dy="20">that support them.</tspan>
     </text>
-    <rect x="28" y="148" width="266" height="32" rx="16" fill="#313244" stroke="#45475A"/>
-    <circle cx="43" cy="164" r="3.5" fill="#A6E3A1"/>
-    <text x="54" y="169" font-size="14" font-weight="550" fill="#CDD6F4">Open to 6-month PFE internships</text>
+    <rect x="28" y="148" width="266" height="32" rx="16" fill="#161B22" stroke="#30363D"/>
+    <circle cx="43" cy="164" r="3.5" fill="#56D364"/>
+    <text x="54" y="169" font-size="14" font-weight="550" fill="#E6EDF3">Open to 6-month PFE internships</text>
   </g>
 </svg>

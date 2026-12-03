@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="224" viewBox="0 0 760 224">
+  <title>El Mehdi Elkabia</title>
+  <desc>Software Engineer | Full-Stack Developer. I build web applications and the systems that support them. Open to 6-month PFE internships.</desc>
+  <defs>
+    <linearGradient id="accent">
+      <stop stop-color="#0969DA"/>
+      <stop offset="1" stop-color="#0969DA"/>
+    </linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#D0D7DE"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="758" height="222" rx="17" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="2"/>
+  <rect x="16" y="17" width="3" height="190" rx="1.5" fill="url(#accent)"/>
+
+  <g font-family="system-ui, sans-serif">
+    <text x="42" y="79" font-size="53" font-weight="720" letter-spacing="-1.7" fill="#1F2328">El Mehdi Elkabia</text>
+    <text x="44" y="114" font-size="23" font-weight="620" fill="#0969DA">Software Engineer | Full-Stack Developer</text>
+    <text x="44" y="147" font-size="17" fill="#57606A">I build web applications and the systems that support them.</text>
+    <rect x="43" y="168" width="255" height="34" rx="17" fill="#EFF2F5" stroke="#D0D7DE"/>
+    <circle cx="60" cy="185" r="3.5" fill="#1A7F37"/>
+    <text x="72" y="190" font-size="14" font-weight="550" fill="#1F2328">Open to 6-month PFE internships</text>
+  </g>
+
+  <!-- Browser windows and socket routes share a single point of connection. -->
+  <rect x="551" y="17" width="192" height="190" rx="12" fill="#F6F8FA" stroke="#D0D7DE"/>
+  <rect x="561" y="28" width="172" height="168" fill="url(#grid)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M578 66h33l20 22h27v32l18 20h43M578 157h23l27-34h39l17-21h35" stroke="url(#accent)" stroke-width="1.5"/>
+    <rect x="615" y="91" width="59" height="45" rx="7" fill="#EFF2F5" stroke="#0969DA" stroke-width="1.5"/>
+    <path d="M615 102h59m-46 13 6 5-6 5m12 0h10" stroke="#1A7F37" stroke-width="1.5"/>
+  </g>
+  <g fill="#F6F8FA" stroke-width="1.5">
+    <circle cx="578" cy="66" r="4" stroke="#0969DA"/>
+    <circle cx="578" cy="157" r="4" stroke="#0969DA"/>
+    <circle cx="719" cy="102" r="4" stroke="#0969DA"/>
+    <circle cx="719" cy="140" r="4" stroke="#0969DA"/>
+  </g>
+</svg>

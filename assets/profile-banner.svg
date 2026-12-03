@@ -3,37 +3,37 @@
   <desc>Software Engineer | Full-Stack Developer. I build web applications and the systems that support them. Open to 6-month PFE internships.</desc>
   <defs>
     <linearGradient id="accent">
-      <stop stop-color="#CBA6F7"/>
-      <stop offset="1" stop-color="#89B4FA"/>
+      <stop stop-color="#58A6FF"/>
+      <stop offset="1" stop-color="#79C0FF"/>
     </linearGradient>
     <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#45475A"/>
+      <circle cx="1" cy="1" r="1" fill="#30363D"/>
     </pattern>
   </defs>
-  <rect x="1" y="1" width="758" height="222" rx="17" fill="#1E1E2E" stroke="#45475A" stroke-width="2"/>
+  <rect x="1" y="1" width="758" height="222" rx="17" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
   <rect x="16" y="17" width="3" height="190" rx="1.5" fill="url(#accent)"/>
 
   <g font-family="system-ui, sans-serif">
-    <text x="42" y="79" font-size="53" font-weight="720" letter-spacing="-1.7" fill="#CDD6F4">El Mehdi Elkabia</text>
-    <text x="44" y="114" font-size="23" font-weight="620" fill="#CBA6F7">Software Engineer | Full-Stack Developer</text>
-    <text x="44" y="147" font-size="17" fill="#A6ADC8">I build web applications and the systems that support them.</text>
-    <rect x="43" y="168" width="255" height="34" rx="17" fill="#313244" stroke="#45475A"/>
-    <circle cx="60" cy="185" r="3.5" fill="#A6E3A1"/>
-    <text x="72" y="190" font-size="14" font-weight="550" fill="#CDD6F4">Open to 6-month PFE internships</text>
+    <text x="42" y="79" font-size="53" font-weight="720" letter-spacing="-1.7" fill="#E6EDF3">El Mehdi Elkabia</text>
+    <text x="44" y="114" font-size="23" font-weight="620" fill="#58A6FF">Software Engineer | Full-Stack Developer</text>
+    <text x="44" y="147" font-size="17" fill="#8B949E">I build web applications and the systems that support them.</text>
+    <rect x="43" y="168" width="255" height="34" rx="17" fill="#161B22" stroke="#30363D"/>
+    <circle cx="60" cy="185" r="3.5" fill="#56D364"/>
+    <text x="72" y="190" font-size="14" font-weight="550" fill="#E6EDF3">Open to 6-month PFE internships</text>
   </g>
 
   <!-- Browser windows and socket routes share a single point of connection. -->
-  <rect x="551" y="17" width="192" height="190" rx="12" fill="#181825" stroke="#45475A"/>
+  <rect x="551" y="17" width="192" height="190" rx="12" fill="#010409" stroke="#30363D"/>
   <rect x="561" y="28" width="172" height="168" fill="url(#grid)"/>
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
     <path d="M578 66h33l20 22h27v32l18 20h43M578 157h23l27-34h39l17-21h35" stroke="url(#accent)" stroke-width="1.5"/>
-    <rect x="615" y="91" width="59" height="45" rx="7" fill="#313244" stroke="#89B4FA" stroke-width="1.5"/>
-    <path d="M615 102h59m-46 13 6 5-6 5m12 0h10" stroke="#94E2D5" stroke-width="1.5"/>
+    <rect x="615" y="91" width="59" height="45" rx="7" fill="#161B22" stroke="#79C0FF" stroke-width="1.5"/>
+    <path d="M615 102h59m-46 13 6 5-6 5m12 0h10" stroke="#3FB950" stroke-width="1.5"/>
   </g>
-  <g fill="#181825" stroke-width="1.5">
-    <circle cx="578" cy="66" r="4" stroke="#CBA6F7"/>
-    <circle cx="578" cy="157" r="4" stroke="#CBA6F7"/>
-    <circle cx="719" cy="102" r="4" stroke="#89B4FA"/>
-    <circle cx="719" cy="140" r="4" stroke="#89B4FA"/>
+  <g fill="#010409" stroke-width="1.5">
+    <circle cx="578" cy="66" r="4" stroke="#58A6FF"/>
+    <circle cx="578" cy="157" r="4" stroke="#58A6FF"/>
+    <circle cx="719" cy="102" r="4" stroke="#79C0FF"/>
+    <circle cx="719" cy="140" r="4" stroke="#79C0FF"/>
   </g>
 </svg>
