@@ -40,11 +40,11 @@
 
 ## Engineering Focus
 
-I build full-stack web applications and work on lower-level systems projects, from real-time browser interactions to TCP servers in C++.
-
-- **Frontend** · I build interfaces with React, Next.js, and TypeScript. In [Trivia Trap](https://github.com/ElmehdiElkabia/Trivia_trap), that means designing the flow from joining a room to submitting bluffs and voting.
-- **Backend** · I build REST APIs and application workflows with Laravel and Node.js. My work includes [EventFlow](https://github.com/ElmehdiElkabia/EventFlow), an event management platform, and an [inventory tool](https://github.com/ElmehdiElkabia/gestion-stock-ocp) from my internship at OCP Benguerir.
-- **Systems** · At 1337 Coding School, I worked on networking and concurrency in C and C++. My projects include [ft_irc](https://github.com/ElmehdiElkabia/ft_irc), a TCP-based IRC server, and [Philosophers](https://github.com/ElmehdiElkabia/philosophers), a concurrency exercise using threads and mutexes.
+| Area | What I work on | Project |
+| :--- | :--- | :--- |
+| **Frontend** | I build interactive experiences with React, Next.js, and TypeScript, including multiplayer flows for joining rooms, submitting answers, and voting. | [Trivia Trap](https://github.com/ElmehdiElkabia/Trivia_trap) |
+| **Backend** | I build REST APIs and application workflows with Laravel, Node.js, and Redis. At OCP Benguerir, I worked on an internal inventory tool. | [EventFlow](https://github.com/ElmehdiElkabia/EventFlow) · [OCP Inventory](https://github.com/ElmehdiElkabia/gestion-stock-ocp) |
+| **Systems** | At 1337 Coding School, I built a TCP-based IRC server in C++98 and worked with threads and mutexes in C. | [ft_irc](https://github.com/ElmehdiElkabia/ft_irc) · [Philosophers](https://github.com/ElmehdiElkabia/philosophers) |
 
 <h2>GitHub at a Glance</h2>
 
