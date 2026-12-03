@@ -49,45 +49,27 @@
 
 <h2>Selected Work</h2>
 
-<table width="100%">
-<tr>
-<td width="58%" valign="middle">
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=elmehdielkabia&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F149374411%3Fv%3D4&amp;repos=elmehdielkabia%2Fportfolio%2Celmehdielkabia%2FEventFlow%2Celmehdielkabia%2FAlpaca_image_generator%2Celmehdielkabia%2Fphilosophers&amp;v=recruiter-projects-1&amp;mode=light">
-  <img src="https://www.gitskins.com/api/section/projects?username=elmehdielkabia&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F149374411%3Fv%3D4&amp;repos=elmehdielkabia%2Fportfolio%2Celmehdielkabia%2FEventFlow%2Celmehdielkabia%2FAlpaca_image_generator%2Celmehdielkabia%2Fphilosophers&amp;v=recruiter-projects-1&amp;mode=dark" width="100%" alt="Featured repositories: Portfolio, EventFlow, Alpaca Image Generator, and Philosophers">
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=elmehdielkabia&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F149374411%3Fv%3D4&amp;repos=elmehdielkabia%2FTrivia_trap%2Celmehdielkabia%2FEventFlow%2Celmehdielkabia%2Fft_irc%2Celmehdielkabia%2FInception&amp;v=recruiter-projects-2&amp;mode=light">
+  <img src="https://www.gitskins.com/api/section/projects?username=elmehdielkabia&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F149374411%3Fv%3D4&amp;repos=elmehdielkabia%2FTrivia_trap%2Celmehdielkabia%2FEventFlow%2Celmehdielkabia%2Fft_irc%2Celmehdielkabia%2FInception&amp;v=recruiter-projects-2&amp;mode=dark" width="100%" alt="Featured repositories: Trivia Trap, EventFlow, ft_irc, and Inception">
 </picture>
-</td>
-<td width="42%" valign="middle">
-<h3><a href="https://github.com/ElmehdiElkabia/portfolio">Portfolio</a></h3>
-<p>My personal website showcasing projects across web development and systems programming.</p>
-<p><a href="https://elmehdielkabia.dev/">Visit the portfolio →</a></p>
-</td>
-</tr>
-</table>
+</p>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top">
-<h3><a href="https://github.com/ElmehdiElkabia/EventFlow">EventFlow</a></h3>
-<p>A full-stack event management platform that uses Redis.</p>
-</td>
-<td width="33%" valign="top">
-<h3><a href="https://github.com/ElmehdiElkabia/Alpaca_image_generator">Alpaca Image Generator</a></h3>
-<p>A JavaScript app for creating custom alpaca avatars from interchangeable image layers.</p>
-</td>
-<td width="34%" valign="top">
-<h3><a href="https://github.com/ElmehdiElkabia/philosophers">Philosophers</a></h3>
-<p>A C implementation of the dining philosophers problem using threads and mutexes.</p>
-</td>
-</tr>
-</table>
+<!-- Projects are ordered for frontend and full-stack recruiting, with systems and infrastructure work included to show technical breadth. -->
+
+| Project | What it demonstrates |
+| --- | --- |
+| **[Trivia Trap](https://github.com/ElmehdiElkabia/Trivia_trap)** | A real-time multiplayer trivia game with room creation, bluff submissions, voting, and scoring. |
+| **[EventFlow](https://github.com/ElmehdiElkabia/EventFlow)** | A full-stack event management platform that uses Redis. |
+| **[OCP Inventory Management](https://github.com/ElmehdiElkabia/gestion-stock-ocp)** | An inventory management application from my web development internship at OCP Benguerir. |
+| **[ft_irc](https://github.com/ElmehdiElkabia/ft_irc)** | An IRC server in C++98 that handles client connections and messaging over TCP sockets. |
+| **[Webserv](https://github.com/ElmehdiElkabia/webserv)** | An HTTP server written in C++98. |
+| **[Inception](https://github.com/ElmehdiElkabia/Inception)** | A containerized stack using Docker, Nginx, WordPress, PHP-FPM, and MariaDB. |
 
 <p align="center">
-  <strong>More systems work</strong> &nbsp;·&nbsp;
-  <a href="https://github.com/ElmehdiElkabia/webserv">Webserv</a> &nbsp;·&nbsp;
-  <a href="https://github.com/ElmehdiElkabia/ft_irc">ft_irc</a> &nbsp;·&nbsp;
-  <a href="https://github.com/ElmehdiElkabia/minishell">Minishell</a> &nbsp;·&nbsp;
-  <a href="https://github.com/ElmehdiElkabia/Inception">Inception</a>
+  <a href="https://elmehdielkabia.dev/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://github.com/ElmehdiElkabia?tab=repositories&amp;type=public">All public repositories</a>
 </p>
 
 <h2>Technical Toolkit</h2>
