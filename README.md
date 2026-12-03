@@ -76,36 +76,37 @@
 
 <p align="center">
   <strong>Languages</strong><br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,js,ts,php&amp;theme=dark">
-    <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,php&amp;theme=light" alt="C, C++, JavaScript, TypeScript, and PHP">
-  </picture>
+  <img src="https://skillicons.dev/icons?i=c" width="42" alt="C" title="C">
+  <img src="https://skillicons.dev/icons?i=cpp" width="42" alt="C++" title="C++">
+  <img src="https://skillicons.dev/icons?i=js" width="42" alt="JavaScript" title="JavaScript">
+  <img src="https://skillicons.dev/icons?i=ts" width="42" alt="TypeScript" title="TypeScript">
+  <img src="https://skillicons.dev/icons?i=php" width="42" alt="PHP" title="PHP">
 </p>
 
 <p align="center">
   <strong>Web Development</strong><br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,laravel,nodejs,express&amp;theme=dark">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,laravel,nodejs,express&amp;theme=light" alt="React, Next.js, Tailwind CSS, Laravel, Node.js, and Express">
-  </picture>
+  <img src="https://skillicons.dev/icons?i=react" width="42" alt="React" title="React">
+  <img src="https://skillicons.dev/icons?i=nextjs" width="42" alt="Next.js" title="Next.js">
+  <img src="https://skillicons.dev/icons?i=tailwind" width="42" alt="Tailwind CSS" title="Tailwind CSS">
+  <img src="https://skillicons.dev/icons?i=laravel" width="42" alt="Laravel" title="Laravel">
+  <img src="https://skillicons.dev/icons?i=nodejs" width="42" alt="Node.js" title="Node.js">
+  <img src="https://skillicons.dev/icons?i=express" width="42" alt="Express" title="Express">
 </p>
 
 <p align="center">
   <strong>Databases &amp; Caching</strong><br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,mongodb,redis&amp;theme=dark">
-    <img src="https://skillicons.dev/icons?i=mysql,mongodb,redis&amp;theme=light" alt="MySQL, MongoDB, and Redis">
-  </picture>
+  <img src="https://skillicons.dev/icons?i=mysql" width="42" alt="MySQL" title="MySQL">
+  <img src="https://skillicons.dev/icons?i=mongodb" width="42" alt="MongoDB" title="MongoDB">
+  <img src="https://skillicons.dev/icons?i=redis" width="42" alt="Redis" title="Redis">
 </p>
 
 <p align="center">
   <strong>Infrastructure &amp; Tools</strong><br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,nginx,linux,git&amp;theme=dark">
-    <img src="https://skillicons.dev/icons?i=docker,nginx,linux,git&amp;theme=light" alt="Docker, Nginx, Linux, and Git">
-  </picture>
+  <img src="https://skillicons.dev/icons?i=docker" width="42" alt="Docker" title="Docker">
+  <img src="https://skillicons.dev/icons?i=nginx" width="42" alt="Nginx" title="Nginx">
+  <img src="https://skillicons.dev/icons?i=linux" width="42" alt="Linux" title="Linux">
+  <img src="https://skillicons.dev/icons?i=git" width="42" alt="Git" title="Git">
 </p>
-
 <h2>Contribution Activity</h2>
 
 <p align="center">
